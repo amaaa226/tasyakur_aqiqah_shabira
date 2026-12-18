@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Undangan Tasyakur Aqiqah Shabira</title>
+<link href="https://fonts.googleapis.com/css2?family=Amiri&family=Dancing+Script:wght@700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="terkunci">
+
+<div id="cover">
+  <div class="bulan">🌙<span>👶🏻</span></div>
+  <p>Tasyakur Aqiqah</p>
+  <h1 data-isi="panggilan"></h1>
+  <p>Kepada Yth.<br><b id="tamu">Bapak/Ibu/Saudara/i</b></p>
+  <button id="buka">💌 Buka Undangan</button>
+</div>
+
+<main>
+  <section>
+    <p class="arab" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+    <h2>Assalamu’alaikum Warahmatullahi Wabarakatuh</h2>
+    <p>Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir pada acara Tasyakur Aqiqah putri kami, sebagai wujud syukur atas kelahirannya.</p>
+  </section>
+
+  <section>
+    <h2>Menuju Hari Bahagia</h2>
+    <div id="hitung">
+      <div><b id="hari">0</b>Hari</div><div><b id="jam">0</b>Jam</div>
+      <div><b id="menit">0</b>Menit</div><div><b id="detik">0</b>Detik</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Si Kecil Kami</h2>
+    <div class="foto bulat">🎀<img src="profil.jpeg" alt="Foto bayi" onerror="this.remove()"></div>
+    <h3 data-isi="nama"></h3>
+    <p data-isi="lahir"></p>
+    <p>Putri tercinta dari<br><b data-isi="ayah"></b><br>&amp;<br><b data-isi="ibu"></b></p>
+  </section>
+
+  <section>
+    <h2>Detail Acara</h2>
+    <div class="kartu">
+      <p>📅 <b data-isi="tanggal"></b></p>
+      <p>⏰ <span data-isi="pukul"></span></p>
+      <p>🏡 <span data-isi="alamat"></span></p>
+      <a class="tombol" id="peta" target="_blank" rel="noopener">📍 Buka Google Maps</a>
+    </div>
+  </section>
+
+  <section class="hadits">
+    <h2>Hadits tentang Aqiqah</h2>
+    <figure class="bingkai">
+      <div class="hiasan" aria-hidden="true">🌙</div>
+      <p class="arab" lang="ar" dir="rtl">كُلُّ غُلَامٍ رَهِينَةٌ بِعَقِيقَتِهِ تُذْبَحُ عَنْهُ يَوْمَ سَابِعِهِ وَيُحْلَقُ وَيُسَمَّى</p>
+      <div class="pemisah" aria-hidden="true">✦ ❀ ✦</div>
+      <blockquote>“Setiap bayi tergadai dengan aqiqahnya, disembelihkan (kambing) untuknya pada hari ketujuh, dicukur dan diberi nama.”</blockquote>
+      <figcaption>HR. Abu Daud no. 2838, At-Tirmidzi no. 1522, Ibnu Majah no. 3165</figcaption>
+    </figure>
+  </section>
+
+  <section>
+    <h2>Galeri Mungil</h2>
+    <div class="galeri">
+      <div class="foto">🍼<img src="foto1.jpeg" alt="Foto 1" onerror="this.remove()"></div>
+      <div class="foto">🧸<img src="fotoo.jpeg" alt="Foto 2" onerror="this.remove()"></div>
+      <div class="foto">🌸<img src="fotoo.jpeg" alt="Foto 3" onerror="this.remove()"></div>
+      <div class="foto">🐰<img src="foto.jpeg" alt="Foto 4" onerror="this.remove()"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Konfirmasi Kehadiran</h2>
+    <form id="rsvp" class="kartu">
+      <input name="nama" placeholder="Nama kamu" aria-label="Nama" required>
+      <select name="hadir" aria-label="Kehadiran"><option>Insya Allah hadir</option><option>Maaf, belum bisa hadir</option></select>
+      <input name="jumlah" type="number" min="1" max="10" value="1" aria-label="Jumlah tamu">
+      <button>Kirim lewat WhatsApp</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Tamu Doa</h2>
+    <form id="doa" class="kartu">
+      <input name="nama" placeholder="Nama kamu" aria-label="Nama" required>
+      <textarea name="pesan" rows="3" placeholder="Tulis doa untuk si kecil…" aria-label="Doa" required></textarea>
+      <button type="submit">Kirim Doa 💕</button>
+    </form>
+    <ul id="daftar"></ul>
+  </section>
+
+  <section>
+    <h2>Tanda Kasih</h2>
+    <p>Doa restu Anda adalah hadiah terindah. Jika ingin berbagi tanda kasih, dapat melalui:</p>
+    <div id="rekening"></div>
+  </section>
+
+  <section>
+    <h2>Doa untuk Ananda</h2>
+    <p class="arab" dir="rtl">اللّٰهُمَّ اجْعَلْهَا صَالِحَةً مُبَارَكَةً</p>
+    <p><i>Ya Allah, jadikanlah ia anak yang shalihah dan penuh keberkahan.</i></p>
+    <p>Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa. Jazakumullahu khairan.</p>
+    <h3>Wassalamu’alaikum Warahmatullahi Wabarakatuh</h3>
+    <p>Keluarga <span data-isi="ayah"></span> &amp; <span data-isi="ibu"></span></p>
+  </section>
+</main>
+
+<button id="musik" aria-label="Putar atau jeda musik" hidden>🎵</button>
+<audio id="lagu" src="lagu.mp3#t=30" preload="auto" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
